@@ -1,0 +1,17 @@
+Role Redirect System
+
+Admin Dashboard Layout
+
+Pharmacy Dashboard
+
+Lab Dashboard
+
+OT Dashboard
+
+Add User Page for admin
+
+Online/Offline PC tracking
+
+Patient Registration System
+
+Pharmacy Stock & POS Module

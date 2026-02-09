@@ -1,0 +1,23 @@
+RAW:
+{"id":"8","username":"PH-01","role":["pharmacy"],"permissions":["pos.php","suppliers.php","stock_card.php","stock_in_hand.php","stock_receive.php"]}
+
+PARSED:
+Array
+(
+    [id] => 8
+    [username] => PH-01
+    [role] => Array
+        (
+            [0] => pharmacy
+        )
+
+    [permissions] => Array
+        (
+            [0] => pos.php
+            [1] => suppliers.php
+            [2] => stock_card.php
+            [3] => stock_in_hand.php
+            [4] => stock_receive.php
+        )
+
+)

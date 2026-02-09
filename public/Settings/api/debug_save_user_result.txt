@@ -1,0 +1,7 @@
+Array
+(
+    [ok] => 1
+    [error] => 
+    [affected_rows] => 1
+    [insert_id] => 0
+)

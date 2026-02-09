@@ -1,0 +1,13 @@
+[
+    {
+        "item_code": 1,
+        "med_name": "Paracetamol",
+        "purchase_price": 50,
+        "advance_tax": 0,
+        "gst": 0,
+        "sale_percentage": 14,
+        "sale_price": 57,
+        "company_name": "ABC Pharma",
+        "distributor_name": "Farmacon"
+    }
+]

@@ -1,0 +1,6 @@
+frm_reg.php
+	add form validation 
+	alert on revisit
+frm_search
+	alert on revisit
+

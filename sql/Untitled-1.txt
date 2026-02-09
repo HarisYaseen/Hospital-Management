@@ -1,0 +1,1 @@
+http://localhost/hms/setup_database.php

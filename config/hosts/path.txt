@@ -1,0 +1,4 @@
+C:\xampp\apache\conf\extra
+
+
+C:\Windows\System32\drivers\etc

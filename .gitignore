@@ -1,0 +1,18 @@
+# Database debug files
+mysql_debug_output.txt
+*.sql
+!hms.sql
+!sql/hms.sql
+
+# Cursor settings
+.cursor/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Uploads (optional: ignore if they are user-generated)
+# public/uploads/*
+# !public/uploads/.gitkeep

@@ -1,0 +1,1 @@
+UPDATE settings SET hospital_name = 'My Hospital', hospital_phone = '03125547247', hospital_address = 'Mardan Road , Jalal Shah Market ,Near Bank Al Habib (Swabi)', hospital_logo = 'public/uploads/logo/logo_1768806352.jpg' WHERE id = 1
